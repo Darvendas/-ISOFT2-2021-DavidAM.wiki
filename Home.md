@@ -72,6 +72,8 @@ Con respecto al informe, los casos de prueba:
 
 ![](https://media.discordapp.net/attachments/696741102098579515/852933856818102312/unknown.png)
 
-- Plan de mantenimiento: Debido a la falta de tiempo, no se va a realizar el mantenimiento, pero si se va a proponer un plan que podría haber guiado el proceso. 
+## Fase de mantenimiento
+
+Debido a la falta de tiempo, no se va a realizar el mantenimiento, pero si se va a proponer un plan que podría haber guiado el proceso. 
 
 Partiendo de que el programa parece funcionar, y con los informes generados que se encuentran en la rama Reports, se considerarían los errores y defectos detectados por la herramienta y se crearía un plan para solventarlos; por ejemplo, la pareja encargada de la elaboración de cada CDU sería la encargada de arreglar los defectos detectados en el mismo, y dentro del proceso el plan sería solventar los defectos mas graves primero, mientras que los que sean relativos a buenas prácticas / estándares (errores que no comprometen tanto el sistema) serían los últimos. Estos cambios habrían sido previamente evaluados por el equipo para estudiar su viabilidad. 
