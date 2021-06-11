@@ -1,5 +1,5 @@
-Prioridad: 3
+Prioridad: 2
 
-Dificultad: Media
+Dificultad: baja
 
 Autor: David
