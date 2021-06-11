@@ -45,7 +45,7 @@ Finalización del proyecto (fecha prevista): 11/06/2021
 
 # Fase de Elaboración
 
-Se realizaron todos los diagramas de los CDU para el 24/11/2020. Para la fase de elaboración, se harán dos pares de parejas para la obtención de la línea base del sistema, que incluirá los CDU 1 y 2. Estas parejas serán Sergio y Pablo que se encargarán del CDU1, y Aarón y David realizarán el CDU2. Esta realización incluirá la implementación completa de estos CDU, y se realizarán una serie de pruebas para verificar que estos funcionan bien antes de pasar a los siguientes. Las pruebas se realizarán mediante oráculos generados por JUnit, complementándolos en caso necesario, y serán realizadas por el equipo opuesto al que desarrollo el CDU.
+Se realizaron todos los diagramas de los CDU para el 30/05/2021. En la fase de elaboración la realización de los módulos CDU1, CDU2 y finalmente el CDU3, se tendra que tener en cuenta que no se puede proceder al modulo dos sin terminar el uno, y no se realizara el tres sin tener el dos. Esta realización incluirá la implementación completa de estos CDU, y se fabricaran una serie de pruebas para verificar que estos funcionan bien antes de pasar a los siguientes, usando el testing propuesto por el inspector. El testing  se dará mediante oráculos generados por JUnit, complementándolos en caso necesario, y serán realizadas por el equipo opuesto al que desarrollo el CDU.
 
 El CDU1 fue completado el 10/12/2020 con la adición de las pruebas, salvo cambios menores.
 
