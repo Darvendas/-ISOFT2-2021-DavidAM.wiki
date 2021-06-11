@@ -1,5 +1,13 @@
-Prioridad: 2
+Prioridad: 3
 
-Dificultad: baja
+Dificultad: Baja
 
 Autor: David
+
+# DOCUMENTACIÓN
+## Modelo de casos de uso
+![]()
+
+blabla
+
+## Diagrama de clases
