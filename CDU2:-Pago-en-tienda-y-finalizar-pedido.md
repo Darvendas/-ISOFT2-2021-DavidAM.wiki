@@ -1,4 +1,4 @@
-Prioridad: 3
+Prioridad: 2
 
 Dificultad: Media
 
