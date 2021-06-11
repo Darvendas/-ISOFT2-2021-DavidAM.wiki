@@ -16,9 +16,12 @@ El trabajo se va a realizar utilizando la nomenclatura "PUD", se tendrá el ases
 Al analizar el enunciado se ha encontrado los siguientes componentes a desarrollar:
 
 
-- **CDU 1, Pedidos online y offline**: Se deberá poder ver que turnos, tanto de comida como cena, están reservados o disponibles para cada una de las (3) mesas, poder reservar uno de estos turnos y asignar un camarero, cancelar una reserva si su estado no cambia a "ocupada" pasados 20 minutos desde la hora de reserva, y almacenar el tiempo que cada mesa se encuentra en cada uno de los estados especificados.
+- **CDU 1, Pedidos online y offline**: Se deberá poder ver todos los pedidos realizados por los clientes, ya sea que los han realizado de manera online, usando la pagina web, o offline por medio del teléfono o en la propia tienda, los pedidos se irán modificando segun sea necesario. Dentro de los estados posibles tendremos encuenta que:
+   - El usuario puede contactar con la tienda para cancelar el pedido
+   - Si el cliente no recoge su pedido en una semana (168 horas) después de pedir dicho producto, este será automáticamente cancelado
+   - Cuando un producto para a "Listos para recoger", este manda una notificación al cliente para que pueda recogerlo.
 
-- **CDU 2, Pago del Pastel**: El programa deberá almacenar un historial de los productos pedidos por cada mesa, permitir imprimir este historial, y permitir al camarero gestionar los estados de las mesas (previamente mencionado en CDU 2).
+- **CDU 2, Pago del Pastel**: El programa deberá almacenar un historial de los productos pedidos en las tiendas de la compañía, se debe de realizar el tramite monetario adecuado del producto con el usuario, y después se ha de entrabar como resultado un recibo que contenga; la información del usuario, la tienda, la fecha y el dinero
 
 - **CDU 5, Estadísticas Útiles*: El programa deberá realizar automáticamente estadísticas respectivas a:
  
@@ -27,5 +30,12 @@ Al analizar el enunciado se ha encontrado los siguientes componentes a desarroll
   - Tiempo medio de entrega de la nota
   - Tiempo medio de preparación para que quede la mesa libre
   
-Estas estadísticas deberán ser prorrateadas según en número de personas en cada mesa, y clasificarse según restaurante y ciudad.
+Estas estadísticas deberán de tener en cuenta si son de un local en concreto o todos.
+## Arquitectura del sistema
+Sistema monolítico compuesto por múltiples componentes, sin interfaces gráficas de usuario (línea de texto). Cada componente cumplirá con los requisitos especificados en el anterior apartado. Para minimizar la carga del único empleado se eliminara cualquier conexión a una base de datos MySQL.
+
+## Planificación tentativa y costes
+El trabajador le pagaran 10€/h, 8 horas al día, y 4 días a la semana, con un total 132 horas mensuales, o 1320€/mes.
+
+![](https://cdn.discordapp.com/attachments/696741102098579515/852925563375321088/unknown.png)
 
