@@ -47,8 +47,25 @@ Finalización del proyecto (fecha prevista): 11/06/2021
 
 Se realizaron todos los diagramas de los CDU para el 30/05/2021. En la fase de elaboración la realización de los módulos CDU1, CDU2 y finalmente el CDU3, se tendra que tener en cuenta que no se puede proceder al modulo dos sin terminar el uno, y no se realizara el tres sin tener el dos. Esta realización incluirá la implementación completa de estos CDU, y se fabricaran una serie de pruebas para verificar que estos funcionan bien antes de pasar a los siguientes, usando el testing propuesto por el inspector. El testing  se dará mediante oráculos generados por JUnit, complementándolos en caso necesario, y serán realizadas por el equipo opuesto al que desarrollo el CDU.
 
-El CDU1 fue completado el 10/12/2020 con la adición de las pruebas, salvo cambios menores.
-
-El CDU2 fue completado el 19/12/2020 con la adición de las pruebas, dando por finalizada la fase de elaboración, salvo cambios menores.
+El CDU1 fue completado el 02/06/2021 con la adición de las pruebas, salvo cambios menores.
+El CDU2 fue completado el 03/06/2021 con la adición de las pruebas.
+El CDU3 fue completado el 04/06/2021 con la adición de las pruebas dando por finalizada la fase de elaboración.
 
 # Fase de Construcción
+Todas las actividades relativas a la construcción terminaron el día 07/06/2021
+
+# Fase de Transición
+
+- Plan de pruebas: Las pruebas se han definido creando clases JUnit. Se han evaluado todos los métodos posibles para intentar alcanzar la cobertura exigida (75%). Algunos métodos no son posibles de evaluar por el uso de escáneres en la entrada. L
+os informes fueron obtenidos con los plugins que se indicaron: Jacoco y Surefire.
+
+Con respecto al informe, los casos de prueba:
+## Reports CDU1: 
+
+## Reports CDU2: 
+
+## Reports CDU3: 
+
+- Plan de mantenimiento: Debido a la falta de tiempo, no se va a realizar el mantenimiento, pero si se va a proponer un plan que podría haber guiado el proceso. 
+
+Partiendo de que el programa parece funcionar, y con los informes generados que se encuentran en la rama Reports, se considerarían los errores y defectos detectados por la herramienta y se crearía un plan para solventarlos; por ejemplo, la pareja encargada de la elaboración de cada CDU sería la encargada de arreglar los defectos detectados en el mismo, y dentro del proceso el plan sería solventar los defectos mas graves primero, mientras que los que sean relativos a buenas prácticas / estándares (errores que no comprometen tanto el sistema) serían los últimos. Estos cambios habrían sido previamente evaluados por el equipo para estudiar su viabilidad. 
